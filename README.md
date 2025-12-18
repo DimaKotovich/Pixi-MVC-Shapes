@@ -1,5 +1,7 @@
 # DIGICODE – PIXI Shapes Test Task
 
+<img width="1918" height="928" alt="Знімок екрана 2025-12-18 160037" src="https://github.com/user-attachments/assets/8aa15f3d-0833-4b34-bdb6-719d9d3f3318" />
+
 Test task implemented using **PIXI.js**, **TypeScript**, **OOP**, and **MVC architecture**.
 
 The application renders a rectangular area where different geometric shapes are generated, animated with gravity, and controlled via mouse and HTML UI.
