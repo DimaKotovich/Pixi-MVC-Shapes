@@ -1,0 +1,8 @@
+export const Config = {
+  WIDTH: 1190,
+  HEIGHT: 740,
+  BACKGROUND_COLOR: '0x1e1e1e',
+  RECT_PADDING: 20,
+  DEFAULT_GRAVITY: 300,
+  DEFAULT_SPAWN_RATE: 1,
+};

@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIXI MVC SHAPES</title>
+  <link rel="stylesheet" href="/src/styles/styles.css">
+</head>
+<body>
+  <script type="module" src="/src/main.ts"></script>
+  <div class="container">
+    <div id="stats" class="info-panel">
+      <div class="info-item">
+        Shapes: <span id="count">0</span>
+      </div>
+      <div class="info-item">
+        Area: <span id="area">0</span> px²
+      </div>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <div id="controls" class="control-panel">
+    <div class="control-group">
+      <button id="spawnMinus" class="btn">-</button>
+      <span id="spawnValue" class="value">1</span>
+      <button id="spawnPlus" class="btn">+</button>
+    </div>
+    <div class="control-group">
+      <button id="gravityMinus" class="btn">-</button>
+      <span id="gravityValue" class="value">300</span>
+      <button id="gravityPlus" class="btn">+</button>
+    </div>
+  </div>
+  </div>
+</body>
+</html>
